@@ -1,0 +1,8 @@
+all-() format-Java -- Скачивает все форматы Java
+sysexit -- Выйти из приложения
+ConstFunc Confirm *(&&) -- подключает права администратора к приложению
+ConstForwardService -- Подключение функции которая немного захватывает комп
+ContentVersionService() -- УСТАНОВКА САМОГО НОВОГО PYTHON
+RotateScreen -- верчение экрана
+/Promocodes##SetPrikol -- ломает 50 на 50 ваш экрана(можно починить выделя ошибки)
+FileConstVersion -- Подключает всё но без всяких лагов
